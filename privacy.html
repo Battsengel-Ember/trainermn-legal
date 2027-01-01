@@ -16,7 +16,7 @@
     </nav>
     <main>
       <section lang="mn" id="mn">
-        <small>Ember AI · trainermn · 2026-12-28</small>
+        <small>Ember AI · trainermn · 2027-01-01</small>
         <h1>Нууцлалын бодлого</h1>
         <h2>Хэн хариуцах вэ?</h2>
         <p>Ember AI нь trainermn апп болон trainer.mn вебийг ажиллуулдаг. Энэ бодлого хоёуланд хамаарна.</p>
@@ -39,9 +39,13 @@
           14 хоногийн хуваарь, гүйцэтгэлийн тайлбарыг төхөөрөмж дээр тооцно. Баталсан бэлтгэлүүд л
           таны хуанлид нэмэгдэнэ. Жишээ самбарын мэдээлэл түр санах ойд байна.
         </p>
-        <h2>Сонголтоор ашиглах OpenAI чат</h2>
+        <h2 id="coach-mn">Дасгалжуулагчтай чатлах</h2>
         <p>
-          Туршилтын эрхтэй, 18 нас хүрсэн хэрэглэгч зөвшөөрсний дараа л OpenAI руу асуулт илгээнэ.
+          Хөдөлгөөний төрөл, өмнөх ачаалал, өнөөдрийн биеийн байдал, завтай хугацааг тодруулах
+          яриаг төхөөрөмж дээр боловсруулна. Энэ ярианы хариултыг чат үйлчилгээ рүү илгээхгүй.
+          Хуваарийн саналд сонгосон төрөл, хугацаа тусаж болно.
+          18 нас хүрсэн, туршилтын эрхтэй тамирчин “Зөвшөөрч илгээх” үйлдлээр тухайн асуултад
+          хариулт авахыг зөвшөөрвөл мэдээллийг AI үйлчилгээ үзүүлэгч OpenAI хүлээн авна.
           Таны асуулт, өмнө нь OpenAI-д илгээсэн хоёр хүртэлх асуулт, сүүлийн 14 хоногийн бэлтгэлийн тоо,
           гүйцэтгэл, нийт минут, ачаалал, ирэх 14 хоногийн спортын төрөл, минут, төлөвийг дамжуулна.
           Нэр, имэйл, хэрэглэгчийн дугаар, бэлтгэлийн нэр, GPS, эрүүл мэндийн асуулгын хариуг
@@ -53,7 +57,9 @@
           унтраасан. Аюулгүй байдлын бүртгэлд асуулт, хариулт ердийн нөхцөлд 30 хүртэл хоног хадгалагдаж
           болно. Хууль эсвэл аюулгүй байдлын шаардлагаар энэ хугацаа уртсаж болно.
           <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI-ийн өгөгдлийн бодлого</a>.
-          Чат дотор “OpenAI-г салгах” дээр дарж дараагийн илгээлтийг зогсоож болно. Бүртгэлээс гарахад
+          Шинэ чатад зөвшөөрөл зөвхөн нэг илгээлтэд үйлчилнэ. Зөвшөөрөхгүй бол асуултаа илгээхгүйгээр
+          хуваарь, ахицын хэсгээ ашиглаж болно. Хуучин хувилбарт нэг удаагийн нэвтрэлтийн зөвшөөрлийг
+          чатын тохиргооноос цуцална. Бүртгэлээс гарахад
           чатын түүх арилна. Бид HealthKit, Health Connect ашиглахгүй, хувийн мэдээллийг худалдахгүй,
           сурталчилгаанд ашиглахгүй.
         </p>
@@ -72,7 +78,7 @@
         <p><a class="mail" href="mailto:emberai.dev@gmail.com?subject=trainermn">emberai.dev@gmail.com</a></p>
       </section>
       <section lang="en" id="english">
-        <small>Ember AI · trainermn · 2026-12-28</small>
+        <small>Ember AI · trainermn · 2027-01-01</small>
         <h1>Privacy Policy</h1>
         <h2>Who operates the service?</h2>
         <p>
@@ -99,9 +105,12 @@
           Your 14-day draft and local progress summaries are calculated on your device. You choose which
           suggestions to save. Sample dashboards keep changes in memory.
         </p>
-        <h2>Optional OpenAI chat</h2>
+        <h2 id="coach-en">Training chat</h2>
         <p>
-          The pilot is opt-in for authorized athletes aged 18 or older. After you enable it, we send OpenAI
+          Questions about your preferred activity, recent training, energy and available time are
+          handled on your device. Those answers are not sent as chat messages. The proposed schedule
+          may reflect the activity and duration you chose. Remote answers are optional for authorized
+          athletes aged 18 or older. When you choose “Agree &amp; send” for a reply, we send our AI provider OpenAI
           your question, up to two previous OpenAI questions, counts of planned and completed sessions,
           total minutes and load over 14 days, and sports, minutes and status for the next 14 days.
           We exclude account identifiers, name, email, workout titles, GPS and health questionnaire answers
@@ -112,7 +121,9 @@
           transcripts in its database. We request that OpenAI not store responses. Abuse monitoring logs
           may include prompts and responses for up to 30 days by default, or longer for legal or safety
           reasons. See <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI data controls</a>.
-          Choose Turn off OpenAI in chat to stop future sharing. Signing out clears the local conversation.
+          Each permission applies to one send. You can use scheduling and progress tools without sending
+          a question. In older versions you can withdraw permission for the current visit in chat settings.
+          Signing out clears your local conversation.
           We do not access HealthKit or Health Connect, sell personal data or use it for advertising.
         </p>
         <h2>Retention and your choices</h2>
